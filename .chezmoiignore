@@ -1,0 +1,72 @@
+# ── Security: NEVER track these ──────────────────────────────
+
+# SSH private keys (not the config — that's tracked)
+.ssh/id_*
+.ssh/*.key
+.ssh/*.pem
+.ssh/*.sk
+.authorized_keys  # host-specific, not useful to sync
+
+# Hermes credentials
+.hermes/.env
+.hermes/.env.*
+.hermes/auth.json
+.hermes/google_client_secret.json
+.hermes/google_token.json
+.hermes/honcho.json
+
+# Bitwarden
+.config/Bitwarden\ CLI/data.json
+.local/share/Bitwarden*
+
+# ── Caches & transient state ─────────────────────────────────
+
+# Session databases
+state.db
+state.db-shm
+state.db-wal
+response_store.db
+response_store.db-shm
+response_store.db-wal
+kanban.db
+
+# Logs
+*.log
+logs/
+
+# Caches
+.cache/
+.hermes/cache/
+.hermes/audio_cache/
+.hermes/image_cache/
+.hermes/browser_screenshots/
+.hermes/pastes/
+.hermes/sandboxes/
+.hermes/spawn-trees/
+.hermes/state-snapshots/
+
+# Auto-generated / transient
+.hermes/kanban/
+.hermes/plans/
+.hermes/data/
+.hermes/processes.json
+.hermes/gateway_state.json
+.hermes/gateway.lock
+.hermes/gateway.pid
+.hermes/channel_directory.json
+.hermes/discord_threads.json
+
+# Model caches
+.hermes/models_dev_cache.json
+.hermes/provider_models_cache.json
+.hermes/ollama_cloud_models_cache.json
+.hermes/context_length_cache.yaml
+.hermes/skills/
+.hermes/hermes-agent/
+
+# OS artifacts
+**/.DS_Store
+**/Thumbs.db
+*~
+*.swp
+*.swo

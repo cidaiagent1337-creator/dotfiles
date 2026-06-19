@@ -1,0 +1,24 @@
+# SSH Client Configuration
+# Managed by chezmoi — template for host-specific overrides
+# Add host entries below. Private keys are excluded via .chezmoiignore
+
+Host *
+    ServerAliveInterval 60
+    ServerAliveCountMax 3
+    IdentitiesOnly yes
+    ControlMaster auto
+    ControlPath ~/.ssh/control/%C
+    ControlPersist 10m
+
+# ── Host Entries ──────────────────────────────────────────────
+# Add your hosts below, e.g.:
+#
+# Host myserver
+#     HostName 192.168.1.100
+#     User cid
+#     IdentityFile ~/.ssh/id_ed25519
+#     Port 22
+#
+# Host github.com
+#     User git
+#     IdentityFile ~/.ssh/id_ed25519

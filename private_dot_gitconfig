@@ -1,0 +1,56 @@
+[user]
+	name = Cid (AI Agent)
+	email = cid@cid-agent-machine.local
+
+[core]
+	editor = nano
+	autocrlf = input
+	whitespace = trailing-space,space-before-tab
+	excludesfile = ~/.gitignore_global
+
+[color]
+	ui = auto
+
+[color "branch"]
+	current = yellow reverse
+	local = green
+	remote = red
+
+[color "diff"]
+	meta = yellow
+	frag = cyan
+	old = red
+	new = green
+
+[color "status"]
+	added = green
+	changed = yellow
+	untracked = red
+
+[push]
+	default = simple
+	autoSetupRemote = true
+
+[fetch]
+	prune = true
+
+[init]
+	defaultBranch = main
+
+[alias]
+	st = status -sb
+	co = checkout
+	br = branch
+	ci = commit -v
+	cia = commit -v --amend
+	di = diff
+	dic = diff --cached
+	lg = log --oneline --graph --decorate -20
+	lga = log --oneline --graph --decorate --all -20
+	last = log -1 --stat
+	unstage = reset HEAD --
+	undo = reset --soft HEAD~1
+	amend = commit --amend --no-edit
+	who = shortlog -sn --no-merges
+	contributors = shortlog -sn --no-merges --all
+	find = "!f() { git log --all --oneline -S \"$1\" --source --pretty=format:\"%C(auto)%h %s (%an, %ar)\"; }; f"
